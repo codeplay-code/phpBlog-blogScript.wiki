@@ -84,6 +84,26 @@ Installation Instructions
 
 Changelog
 
+6 January 2024 – Version 2.2
+
+* Added Sidebar Position setting
+* Added Layout setting – Wide or Boxed
+* Added Home Page Posts Per Row setting
+* Added Admin Bar
+* Added SEO Friendly URLs
+* Added Posts count to Sidebar Categories
+* Comments module improvements
+* Blog page updates
+* Responsiveness improvements
+* Improved post sharing
+* Improved SEO
+* Database Settings table is migrated to file-based
+* Admin Panel improvements
+* Core improvements
+* Performance improvements
+* UI improvements
+* Fixed Bugs
+
 15 June 2023 – Version 2.1
 
 Improved Gallery module
