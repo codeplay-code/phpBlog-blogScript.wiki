@@ -1,4 +1,4 @@
-See Demo : https://marcocodeplay.altervista.org/
+See Demo : http://krockthemes.altervista.org/
 
 * Admin access : Demo Admin 
 
